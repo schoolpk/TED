@@ -1,0 +1,6 @@
+Mở và đăng nhập App Scripts
+tạo
+Start scripting -> New project -> Copy toàn bộ trong .gs dán vào trong Apps Script -> Dán ID của sheet vào trong var SHEET_ID = '(gán vào đây)' -> Triển khai -> tùy chọn triển khai -> Chọn loại (ung dung web) -> người truy cập bất kì ai -> Triển khai -> Ủy quyền truy cập -> sao chép url -> Chọn đổi từ safe sang doGet trên thanh công cụ rồi chạy
+
+Sau khi đã copy url:
+mở html tìm var ENDPOINT=''; và dán URL vào giữa hai dấu nháy.
