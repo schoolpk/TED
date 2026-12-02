@@ -1,5 +1,5 @@
 // ID của Google Sheet: phần giữa /d/ và /edit trong địa chỉ của Sheet
-var SHEET_ID = '(Lấy ID của Sheet: mở Sheet, địa chỉ có dạng docs.google.com/spreadsheets/d/<ID>/edit. Copy phần <ID>.)';
+var SHEET_ID = '1qRzMa4Xo7Td5nMrHYa_jigrBhL4VCIhSAuAmb8X_jVA';
 var HEADERS = ['Thời gian','Họ tên','Số điện thoại','Email','Số khách','Ngày khởi hành','Nội dung tư vấn'];
 
 // Chống chèn công thức (=, +, -, @) và giữ số 0 đầu của số điện thoại
